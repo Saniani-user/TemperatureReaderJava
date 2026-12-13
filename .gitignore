@@ -5,4 +5,6 @@
 build
 
 # Report and data files
-*.txt
+data — copy.txt
+data.txt
+Report.txt
